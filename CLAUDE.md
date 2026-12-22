@@ -1,6 +1,10 @@
 # clean_up_crew
 
-This project will be a game. The engine hasn't been chosen yet.
+A first-person browser game about cleaning up a city street, built with Three.js and Vite.
+`README.md` has the commands, the controls and where things are.
+
+Merging to `main` publishes the game to GitHub Pages, so run `npm test` and
+`npm run playtest` before you open a pull request.
 
 ## Skills
 

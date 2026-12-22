@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clean Up Crew</title>
+    <meta name="description" content="A first-person game about cleaning up a city street." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b6b46'/%3E%3Cpath d='M16 5c5 7 7 10 7 14a7 7 0 0 1-14 0c0-4 2-7 7-14z' fill='white'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <div id="hud">
+      <section id="score">
+        <p><strong id="stains-left">0</strong> <span id="stains-label">stains left</span></p>
+        <div id="progress" role="progressbar" aria-label="Stains cleaned" aria-valuemin="0">
+          <div id="progress-fill"></div>
+        </div>
+      </section>
+      <div id="crosshair"></div>
+      <div id="under-crosshair">
+        <div id="aim" hidden><div id="aim-fill"></div></div>
+        <p id="hint"></p>
+      </div>
+      <ol id="tools"></ol>
+    </div>
+
+    <main id="start" class="screen">
+      <div class="sign">
+        <h1>Clean Up Crew</h1>
+        <p>This street is filthy. Clean every stain to finish the level.</p>
+        <dl>
+          <div><dt><kbd>1</kbd> Pressure washer</dt><dd>Grime on walls</dd></div>
+          <div><dt><kbd>2</kbd> Broom</dt><dd>Dust and leaves</dd></div>
+          <div><dt><kbd>3</kbd> Mop</dt><dd>Spills</dd></div>
+        </dl>
+        <dl>
+          <div><dt>Move</dt><dd>W A S D, Shift to run</dd></div>
+          <div><dt>Look</dt><dd>Mouse</dd></div>
+          <div><dt>Clean</dt><dd>Hold left mouse button</dd></div>
+          <div><dt>Pause</dt><dd>Esc</dd></div>
+        </dl>
+        <button id="start-button" type="button">Start cleaning</button>
+        <p class="notice" role="status"></p>
+      </div>
+    </main>
+
+    <div id="paused" class="screen" hidden>
+      <div class="sign">
+        <h2>Paused</h2>
+        <button id="resume-button" type="button">Keep cleaning</button>
+        <p class="notice" role="status"></p>
+      </div>
+    </div>
+
+    <div id="won" class="screen" hidden>
+      <div class="sign">
+        <h2>Level complete</h2>
+        <p>The whole street is clean. Your time: <strong id="finish-time"></strong></p>
+        <button id="again-button" type="button">Play again</button>
+        <p class="notice" role="status"></p>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
