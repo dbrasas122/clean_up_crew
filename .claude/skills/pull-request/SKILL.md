@@ -126,5 +126,6 @@ Reading the result:
 If the change can't affect the running game, write "No runtime impact" and why. The table
 can then be removed.
 
-Once the game has an engine, add a repeatable benchmark (a fixed scene and one command)
-to the repository and replace this line with that command.
+Run `npm run bench` on each side. It builds the game, walks a fixed route down the street
+three times, and prints the median and range of every metric above. On a machine without
+Google Chrome, set `CHROME_PATH` to a Chromium program file.
